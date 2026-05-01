@@ -1,0 +1,7 @@
+flask>=3.0.0
+chatterbox-tts
+soundfile
+torchaudio
+imageio-ffmpeg
+edge-tts
+openai-whisper
